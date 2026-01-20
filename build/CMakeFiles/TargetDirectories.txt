@@ -1,0 +1,5 @@
+/home/villaroya/Documents/obspher/projects/modules/event-manager-creator/build/CMakeFiles/event-manager-creator.dir
+/home/villaroya/Documents/obspher/projects/modules/event-manager-creator/build/CMakeFiles/unit_test.dir
+/home/villaroya/Documents/obspher/projects/modules/event-manager-creator/build/CMakeFiles/test.dir
+/home/villaroya/Documents/obspher/projects/modules/event-manager-creator/build/CMakeFiles/edit_cache.dir
+/home/villaroya/Documents/obspher/projects/modules/event-manager-creator/build/CMakeFiles/rebuild_cache.dir

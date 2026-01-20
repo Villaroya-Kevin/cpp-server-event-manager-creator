@@ -1,0 +1,8 @@
+if(TARGET cryptopp::cryptopp-shared AND NOT TARGET cryptopp-shared)
+    add_library(cryptopp-shared INTERFACE IMPORTED)
+    set_property(TARGET cryptopp-shared PROPERTY INTERFACE_LINK_LIBRARIES cryptopp::cryptopp-shared)
+endif()
+if(TARGET cryptopp::cryptopp-static AND NOT TARGET cryptopp-static)
+    add_library(cryptopp-static INTERFACE IMPORTED)
+    set_property(TARGET cryptopp-static PROPERTY INTERFACE_LINK_LIBRARIES cryptopp::cryptopp-static)
+endif()

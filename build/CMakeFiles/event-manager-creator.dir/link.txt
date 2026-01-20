@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libevent-manager-creator.a "CMakeFiles/event-manager-creator.dir/src/database/post.cpp.o" "CMakeFiles/event-manager-creator.dir/src/creator.cpp.o"
+/usr/bin/ranlib lib/libevent-manager-creator.a
